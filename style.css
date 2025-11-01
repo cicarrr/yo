@@ -1,0 +1,66 @@
+#intro{
+    text-align: justify;
+    background-color: bisque;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 200;
+    color:brown
+}
+
+#p2xd{
+    background-color: aquamarine;
+    padding: 90px; 
+    border-radius: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav {
+    background-color: beige;
+    padding: 20px;
+    border: 20px;
+    margin-bottom: 90px;
+}
+
+li{
+    list-style: none;
+    display: inline;
+    margin-right: 20px;
+}
+a{
+    text-decoration: none;
+}
+
+#prox{
+    background-color: aquamarine;
+    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#nosotros{
+    background-color: plum;
+    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+form{
+    background-color: aliceblue;
+    margin: 20px;
+    padding: 20px;
+}
+
+#email,#name,#message{
+    text-align: right ;
+    padding: 5px ;
+    box-sizing: border-box ;
+    margin: 5px;
+
+}
+
+.guardar{
+    text-align: center;
+    content: icon;
+    background-color: bisque;
+    color: black ;
+    box-sizing: border-box ;
+    padding: 5px ;
+
+}
